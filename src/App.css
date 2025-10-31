@@ -1,0 +1,190 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif; /* Adjust font as needed */
+  color: #333;
+}
+
+/* Background gradient for sections (Image 1, Image 2, Image 6, Image 7) */
+.hero-bg,
+.swiftentry-works-bg,
+.what-is-swiftentry-bg,
+.clients-say-bg,
+.footer-bg {
+  background: linear-gradient(
+    135deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  background: radial-gradient(
+    circle at 0% 0%,
+    rgb(2, 0, 36) 0%,
+    rgb(9, 9, 121) 35%,
+    rgb(0, 212, 255) 100%
+  );
+  background: #0d1e4d; /* Fallback for older browsers */
+  background: linear-gradient(
+    90deg,
+    #0d1e4d 0%,
+    #1b3260 50%,
+    #0d1e4d 100%
+  ); /* A simplified blue gradient close to the image */
+  background: linear-gradient(
+    90deg,
+    rgba(13,30,77,1) 0%,
+    rgba(27,50,96,1) 50%,
+    rgba(13,30,77,1) 100%
+  );
+  background-image: url('/public/bg-pattern.png'); /* A subtle pattern if you have one, or comment out */
+  background-size: cover;
+  background-position: center;
+  color: white; /* Text color for dark backgrounds */
+}
+
+/* Specific section backgrounds based on the images */
+.what-is-swiftentry-bg {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#0d1e4d" fill-opacity="1" d="M0,288L48,272C96,256,192,224,288,192C384,160,480,128,576,149.3C672,171,768,245,864,261.3C960,277,1056,235,1152,192C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom; /* Adjust this to make the pattern visible */
+    background-color: #0d1e4d; /* Fallback */
+    padding-bottom: 100px; /* Adjust as needed */
+    color: white;
+}
+
+.why-choose-swiftentry-bg {
+    background-color: white; /* This section is white */
+    color: #333;
+}
+
+.what-our-clients-say-bg {
+  /* This section has a blue background with a subtle wave pattern */
+  background-color: #0d1e4d;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#0d1e4d" fill-opacity="1" d="M0,288L48,272C96,256,192,224,288,192C384,160,480,128,576,149.3C672,171,768,245,864,261.3C960,277,1056,235,1152,192C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+  background-repeat: no-repeat;
+  background-size: cover; /* or contain, depending on pattern */
+  background-position: top; /* Adjust to position the wave */
+  color: white;
+  padding: 80px 0;
+}
+
+/* Adjustments for heading colors based on section */
+.hero-bg h1, .hero-bg h2, .hero-bg p,
+.what-is-swiftentry-bg h1, .what-is-swiftentry-bg h2, .what-is-swiftentry-bg p,
+.what-our-clients-say-bg h1, .what-our-clients-say-bg h2, .what-our-clients-say-bg p,
+.footer-bg h1, .footer-bg h2, .footer-bg p {
+  color: white;
+}
+
+/* Specific text colors for headers */
+.text-primary-swiftentry {
+  color: #007bff !important; /* A bright blue for highlights */
+}
+
+/* Buttons */
+.btn-swiftentry-primary {
+  background-color: #007bff; /* Bright blue */
+  border-color: #007bff;
+  color: white;
+}
+.btn-swiftentry-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.btn-outline-light-swiftentry {
+  border-color: white;
+  color: white;
+}
+.btn-outline-light-swiftentry:hover {
+  background-color: white;
+  color: #007bff;
+}
+
+/* Input fields */
+.form-control-swiftentry {
+  border-radius: 0.5rem;
+  border: 1px solid #ced4da;
+}
+
+/* Custom card styles for features */
+.feature-card {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background-color: #f8f9fa; /* Light background */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  height: 100%; /* Ensure cards have equal height */
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+.feature-card .icon {
+  font-size: 2.5rem;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+.feature-card h5 {
+  font-weight: 600;
+  color: #333;
+}
+.feature-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Client testimonial cards */
+.testimonial-card {
+  background-color: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+.testimonial-card .avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.testimonial-card .stars {
+  color: gold; /* Or a specific yellow/orange */
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* FAQ Accordion */
+.accordion-button:not(.collapsed) {
+  color: white; /* Text color for active accordion header */
+  background-color: #007bff; /* Background for active accordion header */
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.08);
+}
+.accordion-button {
+    background-color: #1a4a9c; /* Darker blue for inactive headers */
+    color: white;
+    border: none;
+}
+.accordion-item {
+    background-color: transparent;
+    border: none;
+    margin-bottom: 10px;
+}
+.accordion-body {
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent white for body */
+    color: white;
+    border-radius: 0 0 0.5rem 0.5rem;
+    padding: 1.5rem;
+}
+.accordion-button::after {
+    filter: invert(1); /* Invert arrow color to white */
+}
+
+/* Utility classes for spacing */
+.py-6 { padding-top: 4rem !important; padding-bottom: 4rem !important; } /* Custom padding */
+.my-6 { margin-top: 4rem !important; margin-bottom: 4rem !important; } /* Custom margin */
+
+/* Default images styling */
+.img-fluid-responsive {
+  max-width: 100%;
+  height: auto;
+}
